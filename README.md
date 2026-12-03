@@ -1,3 +1,0 @@
-# CSharp
-
-ÅrhusTech-C#
